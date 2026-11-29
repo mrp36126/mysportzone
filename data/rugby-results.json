@@ -642,21 +642,21 @@
     "HomeTeam": "Scotland",
     "AwayTeam": "Argentina",
     "MatchDate": "2026-11-29",
-    "Venue": "Murrayfield in Edinburgh: Scotland",
+    "Venue": "Allianz Stadium",
     "KickOffTime": "15:10",
-    "HomeScore": "",
-    "AwayScore": "",
-    "MatchStatus": ""
+    "HomeScore": "26",
+    "AwayScore": "34",
+    "MatchStatus": "FT"
   },
   {
     "Competition": "Nations Championship 2026",
     "HomeTeam": "South Africa",
     "AwayTeam": "France",
     "MatchDate": "2026-11-29",
-    "Venue": "Stade de France in Saint-Denis: France",
+    "Venue": "Allianz Stadium",
     "KickOffTime": "18:40",
-    "HomeScore": "",
-    "AwayScore": "",
-    "MatchStatus": ""
+    "HomeScore": "34",
+    "AwayScore": "40",
+    "MatchStatus": "FT"
   }
 ]
