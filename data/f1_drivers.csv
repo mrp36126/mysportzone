@@ -1,18 +1,18 @@
 Position,Change,Driver,Team,CarNumber,Points,PointsChange
-1,0,Kimi Antonelli,Mercedes,12,427,25
-2,0,Max Verstappen,Red Bull Racing,3,316,12
-3,0,George Russell,Mercedes,63,282,18
-4,0,Lewis Hamilton,Ferrari,44,275,8
-5,0,Lando Norris,McLaren,1,274,10
-6,0,Charles Leclerc,Ferrari,16,256,6
-7,0,Oscar Piastri,McLaren,81,182,15
-8,0,Isack Hadjar,Red Bull Racing,6,126,4
-9,0,Liam Lawson,Racing Bulls,30,91,2
-10,0,Pierre Gasly,Alpine,10,52,0
+1,0,Kimi Antonelli,Mercedes,12,442,15
+2,0,Max Verstappen,Red Bull Racing,3,341,25
+3,0,George Russell,Mercedes,63,292,10
+4,1,Lando Norris,McLaren,1,286,12
+5,-1,Lewis Hamilton,Ferrari,44,283,8
+6,0,Charles Leclerc,Ferrari,16,262,6
+7,0,Oscar Piastri,McLaren,81,200,18
+8,0,Isack Hadjar,Red Bull Racing,6,130,4
+9,0,Liam Lawson,Racing Bulls,30,91,0
+10,0,Pierre Gasly,Alpine,10,54,2
 11,0,Arvid Lindblad,Racing Bulls,41,38,0
 12,0,Franco Colapinto,Alpine,43,35,0
-13,0,Oliver Bearman,Haas F1 Team,87,23,0
-14,0,Gabriel Bortoleto,Audi,5,15,1
+13,0,Oliver Bearman,Haas F1 Team,87,24,1
+14,0,Gabriel Bortoleto,Audi,5,15,0
 15,0,Nico Hulkenberg,Audi,27,14,0
 16,0,Carlos Sainz,Williams,55,11,0
 17,0,Esteban Ocon,Haas F1 Team,31,7,0

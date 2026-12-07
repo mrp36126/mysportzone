@@ -1,12 +1,12 @@
 Position,Change,Constructor,Driver1,Driver1Points,Driver2,Driver2Points,Points,PointsChange
-1,0,Mercedes,Kimi Antonelli,427,George Russell,282,709,43
-2,0,Ferrari,Lewis Hamilton,275,Charles Leclerc,256,531,14
-3,0,Red Bull Racing,Max Verstappen,316,Isack Hadjar,126,456,16
-4,0,McLaren,Lando Norris,274,Oscar Piastri,182,456,25
-5,0,Racing Bulls,Liam Lawson,91,Arvid Lindblad,38,116,2
-6,0,Alpine,Pierre Gasly,52,Franco Colapinto,35,87,0
-7,0,Haas F1 Team,Oliver Bearman,23,Esteban Ocon,7,31,0
-8,0,Audi,Gabriel Bortoleto,15,Nico Hulkenberg,14,29,1
+1,0,Mercedes,Kimi Antonelli,442,George Russell,292,734,25
+2,0,Ferrari,Lewis Hamilton,283,Charles Leclerc,262,545,14
+3,1,McLaren,Lando Norris,286,Oscar Piastri,200,486,30
+4,-1,Red Bull Racing,Max Verstappen,341,Isack Hadjar,130,485,29
+5,0,Racing Bulls,Liam Lawson,91,Arvid Lindblad,38,116,0
+6,0,Alpine,Pierre Gasly,54,Franco Colapinto,35,89,2
+7,0,Haas F1 Team,Oliver Bearman,24,Esteban Ocon,7,32,1
+8,0,Audi,Gabriel Bortoleto,15,Nico Hulkenberg,14,29,0
 9,0,Williams,Carlos Sainz,11,Alexander Albon,5,16,0
 10,0,Aston Martin,Fernando Alonso,7,Lance Stroll,0,7,0
 11,0,Cadillac,Valtteri Bottas,0,Sergio Perez,0,0,0
