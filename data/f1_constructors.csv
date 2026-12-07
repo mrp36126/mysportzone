@@ -1,8 +1,8 @@
 Position,Change,Constructor,Driver1,Driver1Points,Driver2,Driver2Points,Points,PointsChange
-1,0,Mercedes,Kimi Antonelli,442,George Russell,292,734,25
+1,0,Mercedes,Kimi Antonelli,442,George Russell,294,736,27
 2,0,Ferrari,Lewis Hamilton,283,Charles Leclerc,262,545,14
-3,1,McLaren,Lando Norris,286,Oscar Piastri,200,486,30
-4,-1,Red Bull Racing,Max Verstappen,341,Isack Hadjar,130,485,29
+3,0,Red Bull Racing,Max Verstappen,341,Isack Hadjar,130,485,29
+4,0,McLaren,Lando Norris,284,Oscar Piastri,200,484,28
 5,0,Racing Bulls,Liam Lawson,91,Arvid Lindblad,38,116,0
 6,0,Alpine,Pierre Gasly,54,Franco Colapinto,35,89,2
 7,0,Haas F1 Team,Oliver Bearman,24,Esteban Ocon,7,32,1
