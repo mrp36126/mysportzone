@@ -1,47 +1,49 @@
 Round,RaceName,Circuit,Country,FP1Date,FP1Time,FP2Date,FP2Time,SprintQualiDate,SprintQualiTime,SprintDate,SprintTime,FP3Date,FP3Time,QualiDate,QualiTime,RaceDate,RaceTime,TrackImage
 
-1,Australian Grand Prix,Albert Park Circuit,Australia,2026-03-20,03:30,2026-03-20,07:00,,,,,2026-03-21,03:30,2026-03-21,07:00,2026-03-22,06:00,
+1,Bahrain Grand Prix (Sprint),Gulf Air Bahrain,Bahrain,2027-03-12,13:30,,,2027-03-12,17:30,2027-03-13,14:00,,,2027-03-13,18:00,2027-03-14,17:00,images/tracks/bahrain.png
 
-2,Chinese Grand Prix (Sprint),Shanghai International Circuit,China,2026-04-17,05:30,,,2026-04-17,09:00,2026-04-18,05:30,,,2026-04-18,09:00,2026-04-19,09:00,
+2,Saudi Arabian Grand Prix,Jeddah Corniche Circuit,Saudi Arabia,2027-03-19,15:30,2027-03-19,19:00,,,,,2027-03-20,15:30,2027-03-20,19:00,2027-03-21,20:00,images/tracks/saudi.png
 
-3,Japanese Grand Prix,Suzuka Circuit,Japan,2026-04-03,04:30,2026-04-03,08:00,,,,,2026-04-04,04:30,2026-04-04,08:00,2026-04-05,07:00,
+3,Australian Grand Prix (Sprint),Albert Park Circuit,Australia,2027-04-02,03:30,,,2027-04-02,07:30,2027-04-03,03:00,,,2027-04-03,07:00,2027-04-04,07:00,images/tracks/australia.png
 
-4,Miami Grand Prix,Miami International Autodrome,USA,2026-05-01,18:30,,,2026-05-01,22:30,2026-05-02,18:00,,,2026-05-02,22:00,2026-05-03,19:00,images/tracks/miami.png
+4,Japanese Grand Prix (Sprint),Suzuka Circuit,Japan,2027-04-09,04:30,,,2027-04-09,08:30,2027-04-10,04:00,,,2027-04-10,08:00,2027-04-11,08:00,images/tracks/japan.png
 
-5,Canadian Grand Prix,Circuit Gilles Villeneuve,Canada,2026-05-22,18:30,,,2026-05-22,22:30,2026-05-23,18:00,,,2026-05-23,22:00,2026-05-24,22:00,images/tracks/canada.png
+5,Chinese Grand Prix,Shanghai International Circuit,China,2027-04-16,07:30,2027-04-16,11:00,,,,,2027-04-17,06:30,2027-04-17,10:00,2027-04-18,09:00,images/tracks/china.png
 
-6,Monaco Grand Prix,Circuit de Monaco,Monaco,2026-06-05,13:30,2026-06-05,17:00,,,,,2026-06-06,12:30,2026-06-06,16:00,2026-06-07,15:00,images/tracks/monaco.png
+6,Miami Grand Prix,Miami International Autodrome,USA,2027-04-30,19:30,2027-04-30,23:00,,,,,2027-05-01,18:30,2027-05-01,22:00,2027-05-02,22:00,images/tracks/miami.png
 
-7,Spanish Grand Prix,Circuit de Barcelona-Catalunya,Spain,2026-06-12,13:30,2026-06-12,17:00,,,,,2026-06-13,12:30,2026-06-13,16:00,2026-06-14,15:00,images/tracks/spain.png
+7,Canadian Grand Prix (Sprint),Circuit Gilles Villeneuve,Canada,2027-05-21,18:30,,,2027-05-21,22:30,2027-05-22,18:00,,,2027-05-22,22:00,2027-05-23,21:00,images/tracks/canada.png
 
-8,Austrian Grand Prix,Red Bull Ring,Austria,2026-06-26,13:30,2026-06-26,17:00,,,,,2026-06-27,12:30,2026-06-27,16:00,2026-06-28,15:00,images/tracks/austria.png
+8,Monaco Grand Prix (Sprint),Circuit de Monaco,Monaco,2027-06-04,12:30,,,2027-06-04,16:30,2027-06-05,12:00,,,2027-06-05,16:00,2027-06-06,15:00,images/tracks/monaco.png
 
-9,British Grand Prix,Silverstone Circuit,UK,2026-07-03,13:30,,,2026-07-03,17:30,2026-07-04,13:00,,,2026-07-04,17:00,2026-07-05,16:00,images/tracks/britain.png
+9,Portugal Grand Prix,The Autodromo Internacional do Algarve,Portugal,2027-06-18,14:30,2027-06-18,18:00,,,2027-06-19,13:30,2027-06-19,17:00,2027-06-20,16:00,images/tracks/portugal.png
 
-10,Belgian Grand Prix,Spa-Francorchamps,Belgium,2026-07-17,13:30,2026-07-17,17:00,,,,,2026-07-18,12:30,2026-07-18,16:00,2026-07-19,15:00,images/tracks/belgium.png
+10,British Grand Prix (Sprint),Silverstone Circuit,UK,2027-07-02,13:30,,,2027-07-02,17:30,2027-07-03,13:00,,,2027-07-03,17:00,2027-07-04,16:00,images/tracks/britain.png
 
-11,Hungarian Grand Prix,Hungaroring,Hungary,2026-07-24,13:30,2026-07-24,17:00,,,,,2026-07-25,12:30,2026-07-25,16:00,2026-07-26,15:00,images/tracks/hungary.png
+11,Austrian Grand Prix,Red Bull Ring,Austria,2027-07-09,13:30,2027-07-09,17:00,,,,,2027-07-10,12:30,2027-07-10,16:00,2027-07-11,15:00,images/tracks/austria.png
 
-12,Dutch Grand Prix,Zandvoort Circuit,Netherlands,2026-08-21,12:30,,,2026-08-21,16:30,2026-08-22,12:00,,,2026-08-22,16:00,2026-08-23,15:00,images/tracks/netherlands.png
+12,Belgian Grand Prix,Spa-Francorchamps,Belgium,2027-07-23,13:30,2027-07-23,17:00,,,,,2027-07-24,12:30,2027-07-24,16:00,2027-07-25,15:00,images/tracks/belgium.png
 
-13,Italian Grand Prix,Monza Circuit,Italy,2026-09-04,12:30,2026-09-04,16:00,,,,,2026-09-05,12:30,2026-09-05,16:00,2026-09-06,15:00,images/tracks/italy.png
+13,Hungarian Grand Prix,Hungaroring,Hungary,2027-07-30,13:30,2027-07-30,17:00,,,,,2027-07-31,12:30,2027-07-31,16:00,2027-08-01,15:00,images/tracks/hungary.png
 
-14,Spanish Grand Prix,Formula 1 TAG Heuer Gran Premio De Espana 2026,Spain,2026-09-11,13:30,2026-09-11,17:00,,,,,2026-09-12,12:30,2026-09-12,16:00,2026-09-13,15:00,images/tracks/spain2.png
+14,Italian Grand Prix (Sprint),Monza Circuit,Italy,2027-09-03,12:30,,,2027-09-03,16:30,2027-09-04,12:00,,,2027-09-04,16:00,2027-09-05,15:00,images/tracks/italy.png
 
-15,Azerbaijan Grand Prix,Baku City Circuit,Azerbaijan,2026-09-24,10:30,2026-09-24,14:00,,,,,2026-09-25,10:30,2026-09-25,14:00,2026-09-26,13:00,images/tracks/azerbaijan.png
+15,Spanish Grand Prix,Formula 1 TAG Heuer Gran Premio De Espana 2027,Spain,2027-09-10,13:30,2027-09-10,17:00,,,,,2027-09-11,12:30,2027-09-11,16:00,2027-09-12,15:00,images/tracks/spain2.png
 
-16,Bahrain Grand Prix,Sepang Circuit,Malaysia,2026-10-02,06:30,2026-10-02,10:00,,,,,2026-10-03,06:30,2026-10-03,10:00,2026-10-04,09:00,images/tracks/bahrain.png
+16,Azerbaijan Grand Prix,Baku City Circuit,Azerbaijan,2027-09-24,10:30,2027-09-24,14:00,,,,,2027-09-25,10:30,2027-09-25,14:00,2027-09-26,13:00,images/tracks/azerbaijan.png
 
-17,Singapore Grand Prix,Marina Bay Circuit,Singapore,2026-10-09,10:30,,,2026-10-09,14:30,2026-10-10,11:00,,,2026-10-10,15:00,2026-10-11,14:00,images/tracks/singapore.png
+17,Turkish Grand Prix,Akfirat circuit,Turkey,2027-10-01,12:30,2027-10-01,16:00,,,,,2027-10-02,11:30,2027-10-02,15:00,2027-10-03,14:00,images/tracks/turkey.png
 
-18,United States Grand Prix,Circuit of the Americas,USA,2026-10-23,19:30,2026-10-23,23:00,,,,,2026-10-24,19:30,2026-10-24,23:00,2026-10-25,22:00,images/tracks/united-states.png
+18,Singapore Grand Prix,Marina Bay Circuit,Singapore,2027-10-08,11:30,2027-10-08,15:00,,,,,2027-10-09,11:30,2027-10-09,15:00,2027-10-10,14:00,images/tracks/singapore.png
 
-19,Mexican Grand Prix,Hermanos Rodriguez Circuit,Mexico,2026-10-30,20:30,2026-10-31,00:00,,,,,2026-10-31,19:30,2026-10-31,23:00,2026-11-01,22:00,images/tracks/mexico.png
+19,United States Grand Prix,Circuit of the Americas,USA,2027-10-22,19:30,2027-10-22,23:00,,,,,2027-10-23,19:30,2027-10-23,23:00,2027-10-24,22:00,images/tracks/united-states.png
 
-20,Brazilian Grand Prix,Interlagos Circuit,Brazil,2026-11-06,17:30,2026-11-06,21:00,,,,,2026-11-07,16:30,2026-11-07,20:00,2026-11-08,19:00,images/tracks/brazil.png
+20,Mexican Grand Prix,Hermanos Rodriguez Circuit,Mexico,2027-10-29,19:30,2027-10-29,23:00,,,,,2027-10-30,19:30,2027-10-30,23:00,2027-10-31,22:00,images/tracks/mexico.png
 
-21,Las Vegas Grand Prix,Las Vegas Strip Circuit,USA,2026-11-20,02:30,2026-11-20,06:00,,,,,2026-11-21,02:30,2026-11-21,06:00,2026-11-22,06:00,images/tracks/las-vegas.png
+21,Brazilian Grand Prix (Sprint),Interlagos Circuit,Brazil,2027-11-05,16:30,,,2027-11-05,20:30,2027-11-06,16:00,,,2027-11-06,20:00,2027-11-07,19:00,images/tracks/brazil.png
 
-22,Qatar Grand Prix,Lusail Circuit,Qatar,2026-11-27,15:30,2026-11-27,19:00,,,,,2026-11-28,16:30,2026-11-28,20:00,2026-11-29,18:00,images/tracks/qatar.png
+22,Las Vegas Grand Prix,Las Vegas Strip Circuit,USA,2027-11-19,02:30,2027-11-19,06:00,,,,,2027-11-20,02:30,2027-11-20,06:00,2027-11-21,06:00,images/tracks/las-vegas.png
 
-23,Abu Dhabi Grand Prix,Yas Marina Circuit,UAE,2026-12-04,11:30,2026-12-04,15:00,,,,,2026-12-05,12:30,2026-12-05,16:00,2026-12-06,15:00,images/tracks/abu-dhabi.png
+23,Qatar Grand Prix (Sprint),Lusail Circuit,Qatar,2027-12-03,15:30,,,2027-12-03,19:30,2027-12-04,16:00,,,2027-12-04,20:00,2027-12-05,18:00,images/tracks/qatar.png
+
+24,Abu Dhabi Grand Prix (Sprint),Yas Marina Circuit,UAE,2027-12-10,11:30,,,2027-12-10,15:30,2027-12-11,12:00,,,2027-12-11,16:00,2027-12-12,15:00,images/tracks/abu-dhabi.png
