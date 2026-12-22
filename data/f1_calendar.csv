@@ -16,7 +16,7 @@ Round,RaceName,Circuit,Country,FP1Date,FP1Time,FP2Date,FP2Time,SprintQualiDate,S
 
 8,Monaco Grand Prix (Sprint),Circuit de Monaco,Monaco,2027-06-04,12:30,,,2027-06-04,16:30,2027-06-05,12:00,,,2027-06-05,16:00,2027-06-06,15:00,images/tracks/monaco.png
 
-9,Portugal Grand Prix,The Autodromo Internacional do Algarve,Portugal,2027-06-18,14:30,2027-06-18,18:00,,,2027-06-19,13:30,2027-06-19,17:00,2027-06-20,16:00,images/tracks/portugal.png
+9,Portugal Grand Prix,The Autodromo Internacional do Algarve,Portugal,2027-06-18,14:30,2027-06-18,18:00,,,,,2027-06-19,13:30,2027-06-19,17:00,2027-06-20,16:00,images/tracks/portugal.png
 
 10,British Grand Prix (Sprint),Silverstone Circuit,UK,2027-07-02,13:30,,,2027-07-02,17:30,2027-07-03,13:00,,,2027-07-03,17:00,2027-07-04,16:00,images/tracks/britain.png
 
